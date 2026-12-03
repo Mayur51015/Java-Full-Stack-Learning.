@@ -53,3 +53,27 @@ console.log(typeof id);
 console.log(typeof bigNumber);
 console.log(typeof heros);
 console.log(typeof myfunction);
+
+
+//  Stack (Primitive) and Heap (Non-Primitive) Memory
+
+let myname = "Mayur"
+
+let anothername = myname
+
+anothername = "Mayur Khandare"
+
+console.log(Mayur);
+console.log(anothername);
+
+let user = {
+    email:"user@google.com",
+    uip:"user@ybl"
+}
+
+let userTwo = userOne
+
+userTwo.email = "mayur@google,com"
+
+console.log(userOne.email);
+console.log(userTwo.email);
