@@ -1,19 +1,19 @@
-// const score = 400;
-// console.log(score);
+const score = 400;
+console.log(score);
 
-// const balance = new Number(100);
-// console.log(balance);
+const balance = new Number(100);
+console.log(balance);
 
-// console.log(balance.toString().length);
+console.log(balance.toString().length);
 
-// console.log(balance.toFixed(1));
+console.log(balance.toFixed(1));
 
-// const otherNumber = 123.8968;
+const otherNumber = 123.8968;
 
-// console.log(otherNumber.toPrecision(4));
+console.log(otherNumber.toPrecision(4));
 
-// const hundreads = 1000000
-// console.log(hundreads.toLocaleString('en-IN'));
+const hundreads = 1000000
+console.log(hundreads.toLocaleString('en-IN'));
 
 // +++++++++++ Maths +++++++++++
 
