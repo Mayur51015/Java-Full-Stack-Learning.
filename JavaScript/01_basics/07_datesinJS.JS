@@ -12,9 +12,9 @@ console.log(myDate.getFullYear());
 // Type of string:- 
 console.log(typeof myDate);
 
-let myCreatedDate = new Date(2023, 0, 23);
-let myCreatedDate = new Date(2023, 0, 23, 5 ,3);
-let myCreatedDate = new Date("2025-11-27 03:45:00");
+// let myCreatedDate = new Date(2023, 0, 23);
+// let myCreatedDate = new Date(2023, 0, 23, 5 ,3);
+// let myCreatedDate = new Date("2025-11-27 03:45:00");
 console.log(myCreatedDate.toDateString());
 console.log(myCreatedDate.toLocaleDateString());
 
