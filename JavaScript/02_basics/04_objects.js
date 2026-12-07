@@ -51,6 +51,32 @@ console.log(tinderUser);
 console.log(Object.keys(tinderUser));
 console.log(Object.values(tinderUser));
 console.log(Object.entries(tinderUser));
-console.log(Object.bind(tinderUser));
+// console.log(Object.bind(tinderUser));
 
 console.log(tinderUser.hasOwnProperty('isLoggedIn'));
+
+// Lecture No. 17 Objects Destructuring.
+
+const course = {
+    coursename: "Js in Hindi",
+    price:"999",
+    courseInstructor: "Mayur"
+}
+
+// course.courceInstructor
+
+const{courseInstructor:instructor} = course
+console.log(instructor);
+
+
+// {
+//     "name": "Mayur",
+//     "coursename":"Js in hindi",
+//     "price":"false"
+// };
+
+[
+    {},
+    {},
+    {}
+]
