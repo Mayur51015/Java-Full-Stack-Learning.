@@ -7,5 +7,5 @@
 })();
 
 ( (name) => {
-    console.log(`DB CONNECTED TWO ${name}`);
-} )('hitesh')
+    console.log(`Mayur Loves To ${name}`);
+} )('Vaibhavi❤️')
