@@ -27,7 +27,7 @@ for (let index = 0; index < myarray.length; index++) {
      
 }
 
-break and continue key word:-
+// break and continue key word:-
 for (let i = 0; i <= 20; i++) {
     if (i == 5) {
         console.log(`detected 5`);
